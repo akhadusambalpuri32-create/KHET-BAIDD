@@ -1,0 +1,6 @@
+{
+  "name": "Khet Baid",
+  "description": "Smart Crop Leaf Doctor (ଖେତ୍ ବୈଦ୍) — AI for Better Life exhibition app made by Koshali, Bapuji HS Kharmunda, Bijepur, Bargarh (Incharge Teacher Ajit Kumar Sahu & Students).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
